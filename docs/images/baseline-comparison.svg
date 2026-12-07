@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+<title id="title">Flight delay model comparison on the future holdout</title>
+<desc id="desc">Historical route delay rate outperforms logistic regression on ROC-AUC, PR-AUC, and Brier score. Each metric uses a labeled scale beginning at zero.</desc>
+<rect width="960" height="390" rx="18" fill="#f3f6fa"/>
+<g font-family="system-ui, sans-serif" fill="#19263b">
+<text x="35" y="49" font-size="29" font-weight="700">Future holdout comparison</text>
+<text x="36" y="79" font-size="16" fill="#415472">FlightOps Sentinel · 2,206 flights · 4.99% delayed</text>
+<rect x="36" y="103" width="13" height="13" rx="3" fill="#52708e"/>
+<text x="56" y="115" font-size="14">Logistic regression</text>
+<rect x="240" y="103" width="13" height="13" rx="3" fill="#0c8173"/>
+<text x="260" y="115" font-size="14">Historical route delay rate</text>
+<rect x="36" y="139" width="288" height="205" rx="11" fill="white" stroke="#d7e0ec"/>
+<text x="52" y="172" font-size="20" font-weight="700">ROC-AUC</text>
+<text x="52" y="194" font-size="13" fill="#415472">Higher is better</text>
+<rect x="52" y="216" width="96.72" height="20" rx="4" fill="#52708e"/>
+<text x="266" y="231" font-size="15" font-weight="650">0.4836</text>
+<rect x="52" y="265" width="108.74" height="20" rx="4" fill="#0c8173"/>
+<text x="266" y="280" font-size="15" font-weight="650">0.5437</text>
+<path d="M52 306h200" stroke="#bac6d7"/>
+<text x="52" y="327" font-size="12" fill="#415472">0</text>
+<text x="252" y="327" text-anchor="end" font-size="12" fill="#415472">1.00</text>
+<rect x="336" y="139" width="288" height="205" rx="11" fill="white" stroke="#d7e0ec"/>
+<text x="352" y="172" font-size="20" font-weight="700">PR-AUC</text>
+<text x="352" y="194" font-size="13" fill="#415472">Higher is better</text>
+<rect x="352" y="216" width="100.59999999999998" height="20" rx="4" fill="#52708e"/>
+<text x="566" y="231" font-size="15" font-weight="650">0.0503</text>
+<rect x="352" y="265" width="128.39999999999998" height="20" rx="4" fill="#0c8173"/>
+<text x="566" y="280" font-size="15" font-weight="650">0.0642</text>
+<path d="M352 306h200" stroke="#bac6d7"/>
+<text x="352" y="327" font-size="12" fill="#415472">0</text>
+<text x="552" y="327" text-anchor="end" font-size="12" fill="#415472">0.10</text>
+<rect x="636" y="139" width="288" height="205" rx="11" fill="white" stroke="#d7e0ec"/>
+<text x="652" y="172" font-size="20" font-weight="700">Brier score</text>
+<text x="652" y="194" font-size="13" fill="#415472">Lower is better</text>
+<rect x="652" y="216" width="102.80000000000001" height="20" rx="4" fill="#52708e"/>
+<text x="866" y="231" font-size="15" font-weight="650">0.0514</text>
+<rect x="652" y="265" width="98.79999999999998" height="20" rx="4" fill="#0c8173"/>
+<text x="866" y="280" font-size="15" font-weight="650">0.0494</text>
+<path d="M652 306h200" stroke="#bac6d7"/>
+<text x="652" y="327" font-size="12" fill="#415472">0</text>
+<text x="852" y="327" text-anchor="end" font-size="12" fill="#415472">0.10</text>
+<text x="36" y="370" font-size="13" fill="#415472">Source: docs/baseline-results.md · each metric has its own scale</text>
+</g>
+</svg>
