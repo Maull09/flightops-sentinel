@@ -270,7 +270,9 @@ Maull09 [built the MVP covering data, training, scoring, and operations](https:/
 
 ## License
 
-The Python package declares MIT in [pyproject.toml](pyproject.toml). The repository does not include a separate project-wide license file.
+The project code and documentation are available under the [MIT License](LICENSE).
+
+The Python package uses the same MIT declaration in [pyproject.toml](pyproject.toml). The external [Airline Demo Database](https://postgrespro.com/community/demodb) is distributed by Postgres Professional under its own MIT license.
 
 ## Author
 
