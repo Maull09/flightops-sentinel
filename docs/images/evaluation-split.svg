@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+<title id="title">Chronological evaluation split for FlightOps Sentinel</title>
+<desc id="desc">6,575 training rows with a 4.76 percent delayed-flight rate, 2,205 validation rows with a 6.08 percent rate, and 2,206 future holdout rows with a 4.99 percent rate. Blocks show order and are not scaled to row count.</desc>
+<rect width="960" height="230" rx="18" fill="#f3f6fa"/>
+<g font-family="system-ui, sans-serif" fill="#19263b">
+<text x="36" y="48" font-size="28" font-weight="700">Chronological evaluation split</text>
+<text x="36" y="77" font-size="15" fill="#415472">Ordered by scheduled departure · blocks show sequence</text>
+<path d="M306 148h36m276 0h36" stroke="#52708e" stroke-width="2"/>
+<path d="m335 142 7 6-7 6m312-12 7 6-7 6" stroke="#52708e" stroke-width="2" fill="none"/>
+<rect x="36" y="99" width="266" height="105" rx="11" fill="#fefefe" stroke="#cbd6e2"/>
+<text x="52" y="129" font-size="20" font-weight="700">Training</text>
+<text x="52" y="158" font-size="16">6,575 rows · 4.76% delayed</text>
+<text x="52" y="182" font-size="13" fill="#415472">Ends 6 Nov 2025, 15:30 UTC</text>
+<rect x="347" y="99" width="266" height="105" rx="11" fill="#fefefe" stroke="#cbd6e2"/>
+<text x="363" y="129" font-size="20" font-weight="700">Validation</text>
+<text x="363" y="158" font-size="16">2,205 rows · 6.08% delayed</text>
+<text x="363" y="182" font-size="13" fill="#415472">Ends 18 Nov 2025, 18:50 UTC</text>
+<rect x="658" y="99" width="266" height="105" rx="11" fill="#e1f4ef" stroke="#cbd6e2"/>
+<text x="674" y="129" font-size="20" font-weight="700">Future holdout</text>
+<text x="674" y="158" font-size="16">2,206 rows · 4.99% delayed</text>
+<text x="674" y="182" font-size="13" fill="#415472">After the validation boundary</text>
+</g>
+</svg>
